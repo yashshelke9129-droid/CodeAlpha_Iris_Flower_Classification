@@ -1,2 +1,18 @@
-# CodeAlpha_Iris_Flower_Classification
-Machine Learning project for Iris Flower Classification using Python and Scikit-learn.
+# Iris Flower Classification
+
+This project uses Machine Learning to classify Iris flowers into different species.
+
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+## Algorithm
+K-Nearest Neighbors (KNN)
+
+## Accuracy
+100%
+
+## Author
+Yash Shelke
